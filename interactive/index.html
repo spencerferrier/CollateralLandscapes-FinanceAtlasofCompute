@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Collateral Landscapes, interactive</title>
+<meta name="claude:search" content="Collateral Landscapes, the finance atlas of AI compute, as one 3D map. Money lines arc from lenders and owners to data center campuses on a dark relief map of the United States. Switch between 14 views, follow one company, step through 12 circular financing loops, slide through broken deals, run the four clocks to see what happens if a tenant leaves, or take a ten stop tour.">
+<meta name="description" content="Follow the money behind America's AI campuses in 3D: who lent it, who owns the buildings, how it ties into the grid, and who holds the risk.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="night">
+<canvas id="map" tabindex="0" aria-label="3D map of the money behind AI data center campuses. Use Search to reach every campus, company and deal from the keyboard."></canvas>
+<div id="labels" aria-hidden="true"></div>
+<header id="top">
+  <button id="home" title="Back to the whole map"><b>Collateral Landscapes</b><span>AI compute and the grid</span></button>
+  <nav>
+    <button id="b-search" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg><span>Search</span></button>
+    <button id="b-key" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.5M4 12h.5M4 18h.5"/></svg><span>Key and list</span></button>
+    <button id="b-tour"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5z"/></svg><span>Tour</span></button>
+    <button id="b-light" aria-label="Day or night"><svg viewBox="0 0 24 24"><path d="M19 14.5A8 8 0 119.500 5a6.500 6.500 0 009.500 9.500z"/></svg><span>Day</span></button>
+  </nav>
+</header>
+<section id="intro">
+  <p class="asof">As of December 2026</p>
+  <h1>Who paid for America&rsquo;s AI, and who is left holding it</h1>
+  <p id="lede"></p>
+  <div class="go"><button id="i-tour" class="main" disabled>Loading the map</button><button id="i-map" disabled>Explore on your own</button></div>
+  <p class="credit">Created by Spencer Ferrier</p>
+</section>
+<aside id="card" hidden></aside>
+<section id="tour" hidden aria-live="polite"><div id="t-text"></div><div id="t-clock"></div><div class="tnav"><button id="t-prev">Back</button><button id="t-next" class="main">Next</button><span id="t-dots"></span><button id="t-end">End tour</button></div></section>
+<section id="search" class="panel" hidden role="dialog" aria-label="Search"><div class="phead"><input id="q" type="search" placeholder="Company, campus, state or deal" autocomplete="off" aria-label="Search the atlas"><button class="x" data-close>Close</button></div><div id="hits"></div></section>
+<section id="key" class="panel" hidden role="dialog" aria-label="Key and list"></section>
+<div id="moves"><button id="m-in" aria-label="Zoom in">+</button><button id="m-out" aria-label="Zoom out">&minus;</button><button id="m-tilt" aria-label="Tilt the map"><svg viewBox="0 0 24 24"><path d="M4 16l5-8h6l5 8z"/></svg></button><button id="m-turn" aria-label="Turn the map"><svg viewBox="0 0 24 24"><path d="M5 13a7 7 0 1012-5.500M17.500 3.500v4.500h-4.500"/></svg></button></div>
+<footer id="stage"><div id="extra"></div><div class="sum"><strong id="num"></strong><span id="numl"></span></div><div id="parts" role="tablist"></div><div id="chips" role="tablist"></div></footer>
+<div id="tip" hidden></div>
+<noscript>This map needs JavaScript. The plates are at spencerferrier.github.io/CollateralLandscapes-FinanceAtlasofCompute.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

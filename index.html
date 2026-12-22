@@ -29,6 +29,14 @@
   a { color: #0b4f8a; text-decoration: none; }
   a:hover, a:focus { text-decoration: underline; }
   .n { font-weight: bold; margin-right: .35rem; }
+  .live { display: block; margin: .75rem 0 0; border-radius: 6px; overflow: hidden; background: #0b1118; color: #c8d0d9; }
+  .live img { display: block; width: 100%; height: auto; }
+  .live span { display: block; padding: .75rem 1rem .9rem; font-size: .95rem; }
+  .live b { display: block; font-size: 1.15rem; line-height: 1.25; color: #fff; margin-bottom: .15rem; }
+  .live:hover, .live:focus { text-decoration: none; }
+  .live:hover b, .live:focus b { text-decoration: underline; }
+  .part { margin-top: 2.75rem; padding-top: 1.25rem; border-top: 2px solid #1a1a1a; font-size: 1.35rem; }
+  .part + p + h2 { margin-top: 1.25rem; }
   footer { margin-top: 2.5rem; color: #555; font-size: .95rem; }
 </style>
 </head>
@@ -37,6 +45,13 @@
 <h1>Collateral Landscapes: A Financial Geography of AI Compute and the American Grid</h1>
 <p>14 plates on who paid for America's AI build-out, how that money is tied into the electric grid, and where the risk lands.</p>
 <p>As of December 2026.</p>
+
+<h2 class="part">Interactive</h2>
+<p class="note">The whole atlas on one 3D map.</p>
+<a class="live" href="interactive/"><img src="interactive/cover.webp" alt="3D map of the United States with lines of money running from lenders to data center campuses" width="1280" height="560"><span><b>Follow the money</b>Switch between all 14 plates, open any company or campus, step through the loops, and see what runs out first if a tenant leaves.</span></a>
+
+<h2 class="part">Plates</h2>
+<p class="note">14 maps in three parts, each with its own date and sources.</p>
 
 <h2>The Money Map</h2>
 <p class="note">Where the capital comes from and where it lands.</p>
